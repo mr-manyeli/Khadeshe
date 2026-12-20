@@ -2,7 +2,7 @@
 window.CREATOR_CONFIG = {
   name: 'KHADESHE',
   logoName: 'KHADESHE',
-  bio: "I'm an artist originally from Rustenburg, South Africa.\n\nWith a unique identity, undeniable ambition, and a growing presence in the music scene, I continue to establish myself as an artist to watch. My name carries weight, presence and meaning.\n\nKadeshe is not just a name, it's a statement.",
+  bio: "I'm an artist originally from Rustenburg, South Africa.\n\nWith a unique identity, undeniable ambition, and a growing presence in the music scene, I continue to establish myself as an artist to watch. My name carries weight, presence and meaning.\n\nKhadeshe is not just a name, it's a statement.",
   profileImage: 'assets/profile.jpg',
   logoImage: 'assets/motaung-logo.png',
   channelUrl: 'https://www.youtube.com/@Khadeshenicof',
