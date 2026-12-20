@@ -5,7 +5,7 @@ window.CREATOR_CONFIG = {
   bio: "I'm an artist originally from Rustenburg, South Africa.\n\nWith a unique identity, undeniable ambition, and a growing presence in the music scene, I continue to establish myself as an artist to watch. My name carries weight, presence and meaning.\n\nKadeshe is not just a name, it's a statement.",
   profileImage: 'assets/profile.jpg',
   logoImage: 'assets/motaung-logo.png',
-  channelUrl: 'https://www.youtube.com/@motaung.mp4',
+  channelUrl: 'https://www.youtube.com/@Khadeshenicof',
   featured: { title: 'CHANGED', description: 'Music video by Motaung performing.© 2026 Manyeli Music.', youtubeUrl: 'https://youtu.be/Yh8MAw6splA?si=-xelP_FryNdEkX6Y' },
   streaming: { appleMusic: '', spotify: '', youtubeMusic: '' },
   videos: [
